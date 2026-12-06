@@ -28,6 +28,11 @@ I help organizations gain **visibility, operational reliability, and compliance 
 - **Approach:** Asset and dependency inventory, OS lifecycle (EOL) review, patch management and backup analysis, and severity-based Risk Matrix.
 - **Outcome:** Consolidated visibility of critical assets and a practical **30 / 90 / 180-day remediation roadmap** for executive decision-making.
 
+#### [3. Private AI Operational Knowledge Base — Reference Architecture](https://github.com/eclaudin/private-ai-ops-kb-architecture)
+- **Scope:** Private, citation-backed knowledge search across scattered operational documentation for IT teams.
+- **Approach:** Documentation curation, taxonomy design, semantic indexing, private LLM deployment, and source-cited response interfaces.
+- **Outcome:** A governed reference architecture for turning runbooks, SOPs, and technical documentation into a searchable operational knowledge base.
+
 ---
 
 ### Technical Stack
