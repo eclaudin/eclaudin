@@ -18,12 +18,12 @@ I help organizations gain **visibility, operational reliability, and compliance 
 
 ### Reference Case Studies *(Sanitized)*
 
-#### 1. Multicloud Backup Governance & Audit Observability
+#### [1. Multicloud Backup Governance & Audit Observability](https://github.com/eclaudin/multicloud-ops-assessment-framework)
 - **Scope:** Governance and audit mechanisms across distributed workloads in multiple public clouds and corporate accounts.
 - **Approach:** Mapped backup policies, consolidated protected-resource inventories, automated compliance tracking, and supported recovery validation tests.
 - **Outcome:** Higher visibility over protection coverage, reduced manual audit effort, and standardized compliance evidence.
 
-#### 2. Multicloud Modernization & Operational Governance Assessment
+#### [2. Multicloud Modernization & Operational Governance Assessment](https://github.com/eclaudin/multicloud-ops-assessment-framework)
 - **Scope:** Read-Only technical and operational assessment across Linux and Windows Server workloads spanning multiple cloud providers.
 - **Approach:** Asset and dependency inventory, OS lifecycle (EOL) review, patch management and backup analysis, and severity-based Risk Matrix.
 - **Outcome:** Consolidated visibility of critical assets and a practical **30 / 90 / 180-day remediation roadmap** for executive decision-making.
