@@ -3,6 +3,10 @@
 
 IT Infrastructure specialist with **27+ years of experience** in mission-critical Linux/Unix systems, Data Center operations, and enterprise public clouds (**AWS, Microsoft Azure, Google Cloud, and OCI**).
 
+<p align="center">
+  <img src="./assets/multicloud-overview.svg" alt="Multicloud operations across AWS, Microsoft Azure, Google Cloud, and Oracle Cloud Infrastructure" width="100%">
+</p>
+
 I help organizations gain **visibility, operational reliability, and compliance readiness** over their cloud and Linux environments—without disrupting production.
 
 ---
@@ -32,6 +36,33 @@ I help organizations gain **visibility, operational reliability, and compliance 
 - **Scope:** Private, citation-backed knowledge search across scattered operational documentation for IT teams.
 - **Approach:** Documentation curation, taxonomy design, semantic indexing, private LLM deployment, and source-cited response interfaces.
 - **Outcome:** A governed reference architecture for turning runbooks, SOPs, and technical documentation into a searchable operational knowledge base.
+
+### Assessment Dashboards
+
+Illustrative dashboards for the multicloud assessment projects above. All displayed data is synthetic and for demonstration purposes.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/eclaudin/multicloud-ops-assessment-framework">
+        <img src="./assets/Backup-Audit.png" alt="Multicloud backup governance and audit dashboard" width="260">
+      </a>
+      <br><strong>Backup Governance</strong>
+    </td>
+    <td align="center">
+      <a href="https://github.com/eclaudin/multicloud-ops-assessment-framework">
+        <img src="./assets/SSM-Patch.png" alt="AWS Systems Manager patching and compliance dashboard" width="260">
+      </a>
+      <br><strong>Patch Compliance</strong>
+    </td>
+    <td align="center">
+      <a href="https://github.com/eclaudin/multicloud-ops-assessment-framework">
+        <img src="./assets/Inventory.png" alt="Google Cloud inventory and governance dashboard" width="260">
+      </a>
+      <br><strong>Cloud Inventory</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 

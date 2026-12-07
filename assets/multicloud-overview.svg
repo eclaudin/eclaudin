@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title description">
+  <title id="title">Multicloud operations across four cloud platforms</title>
+  <desc id="description">AWS, Microsoft Azure, Google Cloud, and Oracle Cloud Infrastructure connected through a shared operational governance layer.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08172f"/>
+      <stop offset="1" stop-color="#15345b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9900"/>
+      <stop offset=".34" stop-color="#29b6f6"/>
+      <stop offset=".67" stop-color="#34a853"/>
+      <stop offset="1" stop-color="#f04438"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" rx="28" fill="url(#background)"/>
+  <circle cx="130" cy="90" r="180" fill="#ffffff" opacity=".025"/>
+  <circle cx="1480" cy="500" r="230" fill="#ffffff" opacity=".025"/>
+  <text x="800" y="82" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="2">MULTICLOUD OPERATIONS</text>
+  <text x="800" y="121" fill="#b9c9de" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">One operational view across four leading cloud platforms</text>
+  <rect x="70" y="155" width="1460" height="5" rx="2.5" fill="url(#glow)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(78 192)">
+      <rect width="344" height="205" rx="18" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="172" cy="69" r="39" fill="#ff9900"/>
+      <text x="172" y="77" fill="#172337" font-size="22" font-weight="700" text-anchor="middle">AWS</text>
+      <text x="172" y="137" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">Amazon Web Services</text>
+      <text x="172" y="169" fill="#b9c9de" font-size="15" text-anchor="middle">Backup · Systems Manager · Cloud</text>
+    </g>
+    <g transform="translate(456 192)">
+      <rect width="344" height="205" rx="18" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="172" cy="69" r="39" fill="#29b6f6"/>
+      <text x="172" y="77" fill="#08203c" font-size="22" font-weight="700" text-anchor="middle">AZ</text>
+      <text x="172" y="137" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">Microsoft Azure</text>
+      <text x="172" y="169" fill="#b9c9de" font-size="15" text-anchor="middle">Inventory · Governance · Operations</text>
+    </g>
+    <g transform="translate(834 192)">
+      <rect width="344" height="205" rx="18" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="172" cy="69" r="39" fill="#34a853"/>
+      <text x="172" y="77" fill="#ffffff" font-size="19" font-weight="700" text-anchor="middle">GCP</text>
+      <text x="172" y="137" fill="#ffffff" font-size="22" font-weight="700" text-anchor="middle">Google Cloud</text>
+      <text x="172" y="169" fill="#b9c9de" font-size="15" text-anchor="middle">Asset Inventory · Security · Backup</text>
+    </g>
+    <g transform="translate(1212 192)">
+      <rect width="310" height="205" rx="18" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".16"/>
+      <circle cx="155" cy="69" r="39" fill="#f04438"/>
+      <text x="155" y="77" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">OCI</text>
+      <text x="155" y="137" fill="#ffffff" font-size="21" font-weight="700" text-anchor="middle">Oracle Cloud</text>
+      <text x="155" y="169" fill="#b9c9de" font-size="15" text-anchor="middle">Infrastructure · Governance</text>
+    </g>
+  </g>
+
+  <rect x="285" y="445" width="1030" height="58" rx="29" fill="#ffffff" opacity=".1" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="800" y="482" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1">INVENTORY  ·  BACKUP  ·  PATCHING  ·  GOVERNANCE</text>
+</svg>
