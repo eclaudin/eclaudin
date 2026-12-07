@@ -27,10 +27,33 @@ I help organizations gain **visibility, operational reliability, and compliance 
 - **Approach:** Mapped backup policies, consolidated protected-resource inventories, automated compliance tracking, and supported recovery validation tests.
 - **Outcome:** Higher visibility over protection coverage, reduced manual audit effort, and standardized compliance evidence.
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/Backup-Audit.png">
+    <img src="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/Backup-Audit.png" alt="Multicloud backup governance and audit dashboard" width="600">
+  </a>
+</p>
+
 #### [2. Multicloud Modernization & Operational Governance Assessment](https://github.com/eclaudin/multicloud-ops-assessment-framework)
 - **Scope:** Read-Only technical and operational assessment across Linux and Windows Server workloads spanning multiple cloud providers.
 - **Approach:** Asset and dependency inventory, OS lifecycle (EOL) review, patch management and backup analysis, and severity-based Risk Matrix.
 - **Outcome:** Consolidated visibility of critical assets and a practical **30 / 90 / 180-day remediation roadmap** for executive decision-making.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/SSM-Patch.png">
+        <img src="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/SSM-Patch.png" alt="AWS Systems Manager patching and compliance dashboard" width="300">
+      </a>
+      <br><strong>Patch Compliance</strong>
+    </td>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/Inventory.png">
+        <img src="https://raw.githubusercontent.com/eclaudin/multicloud-ops-assessment-framework/main/assets/Inventory.png" alt="Google Cloud inventory and governance dashboard" width="300">
+      </a>
+      <br><strong>Cloud Inventory</strong>
+    </td>
+  </tr>
+</table>
 
 #### [3. Private AI Operational Knowledge Base — Reference Architecture](https://github.com/eclaudin/private-ai-ops-kb-architecture)
 - **Scope:** Private, citation-backed knowledge search across scattered operational documentation for IT teams.
